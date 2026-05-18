@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+.env
+.venv
+env/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.log
+*.parquet
+*.h5
+*.pkl
+*.pt
+*.pth
+data/raw/
+data/cache/
+mlruns/
+.ipynb_checkpoints/
+*.ipynb
+# Exclude data CSVs but keep results CSVs
+data/*.csv
+# Keep results/ CSVs and PNGs tracked
